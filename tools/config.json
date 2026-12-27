@@ -1,0 +1,33 @@
+{
+ "n": 4960,
+ "name": "Design Stationery Planner",
+ "function": "Local design stationery planner with goals, tasks, deadlines and on-device reminders",
+ "palette": "#caffbf",
+ "layout": "blueprint",
+ "port": 49600,
+ "defaults": [
+  24.0,
+  6.0,
+  1.0,
+  8.0
+ ],
+ "result": [
+  18.0,
+  2.25,
+  14.0,
+  25.0
+ ],
+ "inputs": [
+  "Planned stationery pieces",
+  "Already done",
+  "Done per week",
+  "Weeks in the plan"
+ ],
+ "outputs": [
+  "Still to do",
+  "Needed per week",
+  "Projected by the deadline",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"34\" y=\"18\" width=\"52\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"#caffbf\" stroke-width=\"6\"/><path d=\"M46 40 h28 M46 56 h28 M46 72 h18\" stroke=\"#caffbf\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M34 30 h52\" stroke=\"#caffbf\" stroke-width=\"5\"/></svg>"
+}
